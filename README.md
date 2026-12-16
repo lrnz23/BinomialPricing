@@ -1,5 +1,5 @@
 # Options Pricing and Risk Engine
-
+[![tests](https://github.com/lrnz23/binomialpricing/actions/workflows/tests.yml/badge.svg)](https://github.com/lrnz23/binomialpricing/actions/workflows/tests.yml)
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://lrnz23-options.streamlit.app)
 
 A Python engine that prices European and American options with Black-Scholes and a binomial (CRR) tree, backs out
